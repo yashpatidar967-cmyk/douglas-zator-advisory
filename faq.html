@@ -118,6 +118,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="flex items-center gap-3">
         <button type="button" onclick="openBookingModal()" class="hidden sm:inline-flex items-center justify-center px-6 py-3 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg">Book a Consultation</button>
       </div>
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-border-subtle text-primary hover:bg-surface-alt transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface-white border-t border-border-subtle px-6 py-4">
+      <nav aria-label="Mobile Navigation" class="flex flex-col gap-1">
+        <a href="index.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Home</a>
+        <a href="about.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">About</a>
+        <a href="learn.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Learn — 1031 Exchange Guide</a>
+        <a href="deadline-calculator.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle pl-4">1031 Deadline Calculator</a>
+        <a href="insights.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Insights</a>
+        <a href="faq.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">FAQ</a>
+        <a href="credentials.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Credentials</a>
+        <a href="contact.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Contact</a>
+        <a href="contact.html" class="mt-3 w-full inline-flex items-center justify-center px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg text-center">Book a Consultation</a>
+      </nav>
     </div>
   </header>
 
@@ -336,7 +352,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="font-body text-body-md font-medium text-on-surface-muted">Personal Consultation</span>
           <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Still have <span class="text-accent">a question?</span></h2>
         </div>
-        <button type="button" onclick="openBookingModal()" class="px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg shrink-0">Book a Time to Talk</button>
+        <button type="button" onclick="openBookingModal()" class="w-full sm:w-auto inline-flex items-center justify-center text-center px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg shrink-0">Book a Time to Talk</button>
       </div>
     </section>
   </main>

@@ -183,12 +183,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             Douglas M. Zator — Registered Representative of Emerson Equity LLC, Member FINRA/SIPC
           </p>
 
-          <div class="flex flex-wrap lg:flex-nowrap items-center gap-3 pt-1">
-            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openBookingModal()" class="inline-flex items-center justify-center px-3.5 py-3 rounded bg-primary text-on-primary hover:bg-midnight focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change whitespace-nowrap shrink-0">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap items-stretch sm:items-center gap-3 pt-1">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openBookingModal()" class="w-full sm:w-auto inline-flex items-center justify-center text-center px-4 py-3 rounded bg-primary text-on-primary hover:bg-midnight focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change sm:whitespace-nowrap shrink-0">
               <span data-design-text-token="label-lg" class="font-label text-[14px] leading-[20px] font-medium">Book a Consultation</span>
             </button>
 
-            <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-3 rounded border border-primary text-primary hover:bg-surface-alt transition-colors duration-state-change font-label text-[14px] leading-[20px] font-medium whitespace-nowrap shrink-0">
+            <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center text-center gap-1.5 px-4 py-3 rounded border border-primary text-primary hover:bg-surface-alt transition-colors duration-state-change font-label text-[14px] leading-[20px] font-medium sm:whitespace-nowrap shrink-0">
               <span>Check My Background on FINRA BrokerCheck</span>
               <span class="material-symbols-outlined text-[17px]" aria-hidden="true">open_in_new</span>
             </a>
@@ -748,11 +748,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </p>
         </div>
 
-        <div class="flex flex-wrap lg:justify-end items-center gap-4">
-          <button type="button" onclick="openBookingModal()" class="inline-flex items-center justify-center px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg">
+        <div class="flex flex-col sm:flex-row sm:flex-wrap lg:justify-end items-stretch sm:items-center gap-3 sm:gap-4">
+          <button type="button" onclick="openBookingModal()" class="w-full sm:w-auto inline-flex items-center justify-center text-center px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg">
             Book a Consultation
           </button>
-          <a href="about.html" class="inline-flex items-center justify-center px-6 py-3.5 rounded border border-primary text-primary hover:bg-surface-alt transition-colors duration-state-change font-label text-label-lg">
+          <a href="about.html" class="w-full sm:w-auto inline-flex items-center justify-center text-center px-6 py-3.5 rounded border border-primary text-primary hover:bg-surface-alt transition-colors duration-state-change font-label text-label-lg">
             Explore My Approach
           </a>
         </div>

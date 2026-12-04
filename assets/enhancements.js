@@ -1,4 +1,25 @@
 (function () {
+  // Global mobile menu toggle (works across all pages)
+  window.toggleMobileMenu = function () {
+    var menu = document.getElementById('mobile-menu');
+    if (!menu) return;
+    var isHidden = menu.classList.toggle('hidden');
+    var btn = document.querySelector('header button[aria-controls="mobile-menu"], header button[onclick*="toggleMobileMenu"]');
+    if (btn) {
+      btn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    }
+  };
+
+  // Close mobile menu on Escape key
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var menu = document.getElementById('mobile-menu');
+      if (menu && !menu.classList.contains('hidden')) {
+        menu.classList.add('hidden');
+      }
+    }
+  });
+
   var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (prefersReduced) return;
 
@@ -14,7 +35,6 @@
     // Also add staggered reveal to cards / grid items inside sections
     var cards = document.querySelectorAll('main section .grid > *, main details');
     cards.forEach(function (card) {
-      // Avoid double-animating if already in targets
       if (targets.indexOf(card) === -1) {
         targets.push(card);
       }
@@ -22,13 +42,11 @@
 
     targets.forEach(function (el) {
       var rect = el.getBoundingClientRect();
-      // Only hide elements that are below the initial fold
       if (rect.top > window.innerHeight * 0.92) {
         el.classList.add('reveal-on-scroll');
       }
     });
 
-    // Apply subtle stagger to siblings within the same grid
     document.querySelectorAll('main section .grid').forEach(function (grid) {
       var children = Array.prototype.slice.call(grid.children);
       children.forEach(function (child, i) {
