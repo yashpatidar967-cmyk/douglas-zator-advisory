@@ -1,0 +1,423 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights | Douglas M. Zator</title>
+  <meta name="description" content="Editorial articles and guides on 1031 exchanges, Delaware Statutory Trusts, replacement property, and investor timelines.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#11243A',
+        'on-primary': '#FFFFFF',
+        'accent': '#B69A65',
+        'on-accent': '#0B1929',
+        'midnight': '#0B1929',
+        'on-midnight': '#FAF9F6',
+        'surface': '#FAF9F6',
+        'on-surface': '#11243A',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#11243A',
+        'surface-alt': '#F1F4F7',
+        'on-surface-alt': '#11243A',
+        'on-surface-muted': '#596574',
+        'border-subtle': '#E8E3D9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1B5E20',
+        'on-success': '#FFFFFF',
+        'warning': '#7A4F01',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '120px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Libre Baskerville"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['60px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md': ['50px', { lineHeight: '60px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <link rel="stylesheet" href="assets/enhancements.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent/20">
+
+  <header class="sticky top-0 z-40 bg-surface-white border-b border-border-subtle">
+    <div class="max-w-[1240px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex flex-col shrink-0">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-tight">Douglas M. Zator</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">1031 Exchange &amp; DST Guidance</span>
+      </a>
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+        <a href="index.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Home</a>
+        <a href="about.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">About</a>
+        <a href="learn.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Learn</a>
+        <a href="insights.html" aria-current="page" class="font-body text-body-sm font-medium text-primary border-b-2 border-accent py-1">Insights</a>
+        <a href="faq.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">FAQ</a>
+        <a href="credentials.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Credentials</a>
+        <a href="contact.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openBookingModal()" class="hidden sm:inline-flex items-center justify-center px-6 py-3 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg">Book a Consultation</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. EDITORIAL HERO (WARM IVORY) -->
+    <section class="bg-surface text-primary py-section-md lg:py-section-lg border-b border-accent/50">
+      <div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-5 lg:pr-10 lg:border-r lg:border-accent/40">
+          <nav aria-label="Breadcrumb" class="font-body text-body-sm text-on-surface-muted flex items-center gap-2">
+            <a href="index.html" class="hover:text-primary">Home</a>
+            <span aria-hidden="true">›</span>
+            <span class="text-primary">Insights</span>
+          </nav>
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+            <span class="font-body text-body-md font-medium text-on-surface-muted">Editorial Publication</span>
+          </div>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-primary">Editorial <span class="text-accent">Insights</span></h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted">
+            Educational articles on 1031 exchange timelines, Delaware Statutory Trusts, replacement property options, and state-specific rules. All twelve planned article records are preserved below pending final manuscript approval.
+          </p>
+        </div>
+        <div class="lg:col-span-5 flex flex-col gap-4 border-t lg:border-t-0 border-accent/40 pt-6 lg:pt-0">
+          <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/60 bg-midnight p-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVymJt1C8UxugS9bibjlZ6_wuUQO9nnmiBT-XCT1lDY6fFJINJA_dnPXVDTTzAL6-aPkGrg_915S8RrVBBfSYLuvnA9iiqlVXfHD1G-6x_y6W9YpcUFRtqcBsP9cdIvmd2X7FbqvlGSR54ANJvspSBL8cPkawHYaYc8lJHh4-yD8m8v3AitQFkJz5QTmdRbYiSeM5PDgaNYqaLfEAwRXTHGT_SPGFZje_7TA31wtK901Y8DkF8pb_cagb9TUJIkZ8pJA" alt="Private advisory study with walnut bookshelves, brass task lamp, and golden-hour city skyline view" class="w-full h-full object-cover rounded-sm">
+          </div>
+          <div class="flex flex-col gap-1 border-t border-accent/40 pt-3">
+            <span class="font-body text-body-sm font-medium text-on-surface-muted">Editorial Schedule</span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <p class="font-headline text-title-lg font-bold text-primary">12 Planned Guides</p>
+              <p class="font-body text-body-sm text-on-surface-muted">Navigating complex exchange decisions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEATURED MANUSCRIPTS 1–3 (EXECUTIVE NAVY) -->
+    <section class="bg-midnight text-on-midnight py-section-md lg:py-section-lg border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 flex flex-col gap-10">
+        <div class="flex flex-col gap-2 border-b border-accent/40 pb-6">
+          <span class="font-body text-body-md font-medium text-accent">Start Here · Core Guides</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-midnight">Featured <span class="text-accent">Investor Briefings</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x divide-accent/40">
+          <a href="learn.html" class="group py-6 lg:py-0 lg:pr-8 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-primary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiICEIyXSF44XN7BPRivH0hrXXxDote_O0BX6DeDE4mhN7nB7HBP5a5furFjMOfOyBrjCH0ft8IJXx-rej-BT46OrAL4cpUiaVCrWdJKQWcUoJHrYcWNVC3BPhs1-CpZJEq7CVb6E1ShUemuxEurgnaKH0I-ZuhoKpgXkrQeEJJOt2eOPjip1QjBlBkZ_mwJKPWA6_ywJhg8lTiMGlSkDyG-JC6tdN4qecLT788oXVPg9OS2_5qQx5h8oPNztGHVeKbaryYw" alt="Dark navy leather portfolio, champagne-gold pen, and property keys on a warm walnut desk" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-accent">Post 1 · Month TBC</span>
+              <h3 class="font-headline text-[18px] leading-[26px] font-bold text-on-midnight group-hover:underline">You sold your investment property. Now what? A first-week 1031 checklist</h3>
+              <p class="font-body text-body-md text-on-midnight/80">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-accent">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group py-6 lg:py-0 lg:px-8 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-primary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZU6DElSYPFaMzViNRfzN3QRP8NDdG7JVn8fljnlexgc5xJGTan7oDP9IzTjlrAsJKKcQR3AMNwBtmMK3WhoBegO17_-Ovl9DT_S22kGyWb8f2Q9A9TCTHaSK-QZUZAU00ESVNdT0D5FGQdiR8w0QWFV3fdqd3raL2tlY-BsY4qQEsTTzNCDfQr3N9oxzCrSEVlKtD-lmxBgIU_SzDtepM4nRqTyyGGnewBSr11sbAtx1dCGTyLhP6xFBJmSeBg70WKw" alt="Twilight view of modern glass-and-limestone high-rise commercial towers glowing in warm gold along waterfront" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-accent">Post 2 · Month TBC</span>
+              <h3 class="font-headline text-[18px] leading-[26px] font-bold text-on-midnight group-hover:underline">Is a DST right for you? Seven questions I ask investors first</h3>
+              <p class="font-body text-body-md text-on-midnight/80">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-accent">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group py-6 lg:py-0 lg:pl-8 flex flex-col justify-between gap-5">
+            <div class="flex flex-col gap-4">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-primary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhv8yaTqoN64dh2SeDY-yT4YkPAH9fkhJeLcx9MqanILbuM2JKnXGrXTOvnSKEf-PlWu5x14frMQflzogCerpTfC2hCw3U7IL1BupF6TdF_-xtvaEwWUYpDMrjI_vi1bYK0TOZ93PPxywX43UMlxQbeoByB4ZOg6BpV-UU5YVotU196KupHzZ5OxMW-RhMIFwOGx6wEpWXAOMhkHHq2htAxcqDrarNSQlhhrB_8QXWPW_z6BwM4YhY2dkWE8NbevAQMbllEY5q" alt="Modern single-tenant net-lease commercial building with limestone facade and dark bronze trim" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-accent">Post 3 · Month TBC</span>
+              <h3 class="font-headline text-[18px] leading-[26px] font-bold text-on-midnight group-hover:underline">Post 3: Finding replacement property</h3>
+              <p class="font-body text-body-md text-on-midnight/80">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-accent">View Template →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDITORIAL ARCHIVE 4–12 (WARM IVORY) -->
+    <section class="bg-surface text-primary py-section-md lg:py-section-lg border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 flex flex-col gap-12">
+        <div class="flex flex-col gap-2 border-b border-accent/40 pb-6">
+          <span class="font-body text-body-md font-medium text-on-surface-muted">Complete Index</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Planned Articles &amp; <span class="text-accent">Reference Guides</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12">
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7ASW6_Uef6wGYF6txSLahWt1HhH7Cx2Jwc7gOhpaXbpP5VMxIqG4zaW3MLVXSVdTjedzM8VzhSs0UIwKH0z0LHzE2-_OQrrDT2GpTmVYV_F5GZ5bUjfoCfCksqUOYC73fb2RScvIYONLl8ADBjl-BAUeC0rAiMCuu8WARtjy6mEu0kctKFaLwy8OcokSSfAs5PRUEv9GtVip5Yynih_UKZTxYvDevqzQY1wwY4QkfxO8pACbJyuZLNk4MLuTsJxk0LF2W" alt="Upscale brick and limestone duplex and low-rise apartment facade with mature trees in sunset light" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 4 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Tired of being a landlord? What selling a rental can mean for your taxes</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy70I47Mh6wRf8iGz_W0m4mzTmLdXxsQz6lmLAbbzODwr_wKfHFKWvbGC-zFT6jzZAcgG2ePJYIZ4weKGT1RNEvoZkJhPVwzC88Iipxswk0qEMlAgK1L4HYOlhwfgY_eCGbTPvgIK6urilU5pSrL-DsoyO0Ko0XVb6MXhniFJuvj2oGxWy5go9k7QNhD_0nERDZYxJsk_2TxF1WlrrkMqOQsNBM-7_9ZgSbUTeCaH9HKtniQDgVeEb7TmB-MRD11HNQf_7ow" alt="Low-angle architectural shot of twin dark-glass institutional office towers framing warm bronze canopy" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 5 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 5: Delaware Statutory Trusts</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="deadline-calculator.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2G9CpEcBzlL5HMhSI5MxCpHMVad29kz1W1h8Xq2ZzUdbUsLVrT2p5SgQ7f6vCqOeD_QdN6DqC27XTwm5zBbVIp_nDKil9SsJkyRvU4wmAFVorotSOn7ZTDo5otaw-0mPB6-VMyZsg3FNVX1jpF7lBouMVO07WCcon5vUZSgQjxOp_w3m6mS9aSW3tXG0DjsWngUWNompH0p_52VaPT3QYlTCGbYzloEVCR2C4mw8te-k2HpnPrSeaJ_yuP6Cz438tSP-h" alt="Elevated drone view of modern suburban corporate office and industrial flex campus" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 6 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 6: Deadlines and identification rules</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDr7rLepggKZJMmR87oru9jaDXUAety8u0ZYPM7yizmN6la-TG5A-82c_y2Y3EHJWkRjHE2inumRGdVEfCtJdhgYrljBxU3WMNEfnfgr4NiqAN7P1LgJKZEKmER09aK0ttBpAug1jrhJIdKWM9yDP_KMOu9zDCcK_IGF8egO5r-IzaQUjHu5ONadkXn7gA29NQ19QGVm9-4_qj0nsHN7Ay2UFFv-A_SL0340GsZ1ojWoBnV0fQ3gHM7bN5KgFIsN-AwONZ2x9z-" alt="Classical limestone statehouse and financial district buildings catching warm golden sun" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 7 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 7: State-specific considerations</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFBYUfpxUCyTfQZ9kqBQtkILe_0weEQveF0C__Fk4dgMEqESQHQ3xrmvnSYxqvSdQR5Ji0zpLAVxqid_whhsn6ITwQyR6IiCuqSofFlD3RVH5os4e6SGhfFVs8Hft6yIxwc5_hoPTc7JpQDiwuVTJhO-fTRe7SV53RaWvyqi903zC3jWVExO6pWtycWGERzzPqy4ua41ia9wzdnZvY73Fv2QngnzdG305oiKPTXXCwFtaXhzVivNyK5k5e4hkDFCYM0G6H" alt="Clean architectural perspective of modern concrete and glass mixed-use buildings along quiet promenade" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 8 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 8: Common mistakes</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXMQfZo7h-PReQ6_Id8-cg9e3TEMTviSPnVOQzL-wPn_LoIB4inmebnaq0olJkS4sdfME4HHF0U6_NX05bMUxs2rnme4oug81Rae1cFfVUGYW-EPUtohJR_5qDNxghCKvqDpIFlOfKUpOukxy8Gf00W0Lsjl9yFha2eIr24p-LfYXkLTAg0e0k4zyV9fA2Z0NjEygz3KEgtCMJ4Dwq1QI_pOIWsI8rkIZTIfdKXBfFtMWSPyrh4y8cyInZOzr26Xfnsr_0" alt="Golden-hour aerial view of luxury multifamily garden-style apartment community" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 9 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 9: Delaware Statutory Trusts</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqt6_fgai_Vhhc1dqENtkVgR5cYogx3lEc0_sL6xKfHEgZaSDtsIoC1hbQoNNcGKL4M39x048CBxkqB7wd7J-2M7GrDerVAnJHp93PqWkbuMRwsVErx5wUljbXE6nEiun6EEjc-FCNV_i6LcEDkgdvCs7QBk0p6JYNgqNrmVyUC0WicH52mcrcRasNLMAurmpGfQjh9lPIvawdYaJK_Uptahcm9b4IhIPOI-jS6JQITNVfQSByZiXX31wjYcXBJgMsTiXMIcg" alt="Wide-angle metropolitan financial center skyline at blue hour with warm champagne-gold tower lights" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 10 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 10: 721 exchanges</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-accent/50 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/50 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnG6IM3bXJ8MFWFZ4bZtaZeWzPTotfqp0ZpH3_15VgSZgDkltikaZymoDPz86RkpOxHt4FLijLiek_JrtkXJ5kQ5BV2qX-Ur4LjAqiCkYvpLdRB9CIQFCNzi_-BU2Rxz2NcVsCZs84pHueXxw9TLurdu7GBWcz_olxPXj5Cwb-IDtnM-HbcyWpnQbAkWxg1oepotTheTn7gsJMMy5PIc1l93vOYQwXlnBXkk4CGjvfNqSVMnuiRUH7PboGjgLy-X5Uxw" alt="Commercial real estate advisory conference room with dark wood table, rolled blueprints, and sunlit skyline" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Post 11 · Month TBC</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 11: For commercial real estate brokers</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Short answer and manuscript pending approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+
+          <a href="learn.html" class="group border-t border-warning/70 pt-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-warning/60 bg-midnight">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRvc7_KqHUCZRZP2RHzKzsVIzum8qzZhGcyNY2LosbYZKhwB67V1L0hfdHEpIFztnN9C5ZPdbNL8pwB8tNo_5b3mETSlox5-iPZS3SQMmnLN9EevWzCklM2Y2_UydcRISX7c_Pss9VncRnTySFddc6G4rFECIXu76g7PvIT0mnQ42b-Va9aDXi3z8X88yJCDbglfvJBIb56PlHR1Ce09terJSMFwXlj5G4b8YHjccfnWxNCMFbL3X8N_s4vWzItHBH-yHNK_J5" alt="Revitalized urban commercial district featuring restored brick lofts alongside dark-glass mid-rise buildings" class="w-full h-full object-cover opacity-90 group-hover:scale-[1.02] transition-transform duration-300">
+              </div>
+              <span class="font-body text-body-md font-medium text-warning">Post 12 · HOLD</span>
+              <h3 class="font-headline text-[21px] leading-[29px] font-bold text-primary group-hover:underline">Post 12: Opportunity Zones</h3>
+              <p class="font-body text-body-md text-on-surface-muted">Held pending Emerson Equity compliance approval.</p>
+            </div>
+            <span class="font-label text-label-lg text-primary">View Template →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONSULTATION CTA (EXECUTIVE NAVY) -->
+    <section class="bg-midnight text-on-midnight py-section-md border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-body text-body-md font-medium text-accent">Personal Consultation</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-midnight">Want to discuss how these rules <span class="text-accent">apply to your sale?</span></h2>
+          <p class="font-body text-body-lg text-on-midnight/85">Schedule a personal conversation to review your timeline and options.</p>
+        </div>
+        <button type="button" onclick="openBookingModal()" class="px-6 py-3.5 rounded bg-accent text-on-accent hover:bg-surface-white transition-colors duration-state-change font-label text-label-lg shrink-0">
+          Book a Consultation
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-midnight text-on-midnight py-16 lg:py-20">
+    <div class="max-w-[1240px] mx-auto px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 pb-12 lg:pb-14 border-b border-accent/50 items-start">
+        <!-- Brand Information -->
+        <div class="flex flex-col">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-headline text-[22px] leading-[28px] tracking-[-0.1px] text-on-midnight">Douglas M. Zator</span>
+            <span class="font-label text-[12px] leading-[16px] tracking-[1.4px] uppercase text-accent">1031 Exchange &amp; DST Guidance</span>
+          </div>
+          <p class="font-body text-[14px] leading-[1.65] text-on-midnight/75 mt-5">
+            Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or broker-dealer.
+          </p>
+        </div>
+
+        <!-- Key Navigation -->
+        <div class="flex flex-col gap-5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Navigation</h3>
+          <ul class="flex flex-col gap-3.5">
+            <li><a href="index.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Home</a></li>
+            <li><a href="about.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">About</a></li>
+            <li><a href="learn.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Learn</a></li>
+            <li><a href="insights.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Insights</a></li>
+          </ul>
+        </div>
+
+        <!-- Additional Resources -->
+        <div class="flex flex-col gap-5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Resources</h3>
+          <ul class="flex flex-col gap-3.5">
+            <li><a href="faq.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">FAQ</a></li>
+            <li><a href="credentials.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Credentials</a></li>
+            <li><a href="deadline-calculator.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Deadline Calculator</a></li>
+            <li><a href="contact.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="flex flex-col gap-5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Contact</h3>
+          <ul class="flex flex-col gap-3.5 font-body text-[14px] leading-[20px] text-on-midnight/85">
+            <li>Business address: Pending confirmation</li>
+            <li>Phone: Pending confirmation</li>
+            <li>Email: Pending confirmation</li>
+            <li>Hours: Pending confirmation</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Dedicated Legal Disclosure Area -->
+      <div class="pt-10 lg:pt-12 flex flex-col gap-5 font-body text-[14px] leading-[1.65] text-on-midnight/75">
+        <p>
+          Douglas M. Zator is a registered representative offering securities through Emerson Equity LLC, Member
+          <a href="https://www.finra.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">FINRA</a> /
+          <a href="https://www.sipc.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">SIPC</a>.
+          <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Check the background of Douglas M. Zator on FINRA BrokerCheck</a>.
+        </p>
+        <p>
+          This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through a private placement memorandum to qualified investors. Doug Zator does not give tax or legal advice; consult your own tax adviser and qualified intermediary. Securities are offered only where he is registered.
+        </p>
+        <div class="pt-3 flex flex-wrap items-center gap-x-8 gap-y-3 text-[14px] leading-[20px] text-on-midnight/85">
+          <a href="credentials.html#form-crs" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Form CRS (document to be supplied)</a>
+          <a href="privacy.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Privacy Policy</a>
+          <a href="terms.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="booking-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-midnight/70 flex items-center justify-center p-6">
+    <div class="bg-surface-white w-full max-w-lg rounded-md border border-border-subtle p-8 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-md text-primary">Book a Consultation</h2>
+      <p class="font-body text-body-md text-on-surface-muted">Prototype consultation modal.</p>
+      <button type="button" onclick="closeBookingModal()" class="py-3 rounded bg-primary text-on-primary font-label text-label-lg">Close</button>
+    </div>
+  </div>
+  <script>
+    function openBookingModal() { document.getElementById('booking-modal').classList.remove('hidden'); }
+    function closeBookingModal() { document.getElementById('booking-modal').classList.add('hidden'); }
+  </script>
+
+
+  <script src="assets/enhancements.js"></script>
+</body></html>

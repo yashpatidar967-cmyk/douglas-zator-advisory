@@ -1,0 +1,426 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ: Working With Doug Zator on Your 1031 Exchange</title>
+  <meta name="description" content="Answers to common questions about working with Doug Zator: who he is, how a consultation works, where he works, how he&#39;s paid, and quick 1031 basics.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#11243A',
+        'on-primary': '#FFFFFF',
+        'accent': '#B69A65',
+        'on-accent': '#0B1929',
+        'midnight': '#0B1929',
+        'on-midnight': '#FAF9F6',
+        'surface': '#FAF9F6',
+        'on-surface': '#11243A',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#11243A',
+        'surface-alt': '#F1F4F7',
+        'on-surface-alt': '#11243A',
+        'on-surface-muted': '#596574',
+        'border-subtle': '#E8E3D9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1B5E20',
+        'on-success': '#FFFFFF',
+        'warning': '#7A4F01',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '120px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Libre Baskerville"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['60px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md': ['50px', { lineHeight: '60px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <link rel="stylesheet" href="assets/enhancements.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent/20">
+
+  <header class="sticky top-0 z-40 bg-surface-white border-b border-border-subtle">
+    <div class="max-w-[1240px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
+      <a href="index.html" class="flex flex-col shrink-0">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-tight">Douglas M. Zator</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">1031 Exchange &amp; DST Guidance</span>
+      </a>
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+        <a href="index.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Home</a>
+        <a href="about.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">About</a>
+        <a href="learn.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Learn</a>
+        <a href="insights.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Insights</a>
+        <a href="faq.html" aria-current="page" class="font-body text-body-sm font-medium text-primary border-b-2 border-accent py-1">FAQ</a>
+        <a href="credentials.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Credentials</a>
+        <a href="contact.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openBookingModal()" class="hidden sm:inline-flex items-center justify-center px-6 py-3 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg">Book a Consultation</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. INSTITUTIONAL PAGE HERO (WARM IVORY) -->
+    <section class="bg-surface text-primary py-section-md lg:py-section-lg border-b border-accent/50">
+      <div class="max-w-[1240px] mx-auto px-6 flex flex-col gap-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-5 lg:pr-10 lg:border-r lg:border-accent/40">
+            <nav aria-label="Breadcrumb" class="font-body text-body-sm text-on-surface-muted flex items-center gap-2">
+              <a href="index.html" class="hover:text-primary">Home</a>
+              <span aria-hidden="true">›</span>
+              <span class="text-primary">FAQ</span>
+            </nav>
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+              <span class="font-body text-body-md font-medium text-on-surface-muted">Answers &amp; Clarity</span>
+            </div>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-primary">Frequently Asked <span class="text-accent">Questions</span></h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted">
+              The questions investors ask me most, before and during a 1031 exchange. If yours isn&#39;t here, ask me directly.
+            </p>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/60 bg-midnight p-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJI4gmCRC2_3YEhy79ysosgJJUJwEwxf15OfOg6pLtxGeYZ7aViv74563P5aRC6_qhkPK2tyyEQqwGKswxIKDRBP58oG01GCa9B6skHUhnPRXORQmFM2gUfRjhTbPOJamwCW2rJNvk4jBdbIHyOU-CfKcvn8uR1rUEYkkrEB9HwwZaLeUBvuu1Qn0_N-1PAfBu5LJBffzJV6Qef4fJa2uvQ8hUrOvNxiVbpNA4mtJovu3K80c9DoeDEHA" alt="Private wealth advisory lounge with navy armchairs, travertine table, and skyline window" class="w-full h-full object-cover rounded-sm">
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-accent/40 border-t border-accent/40 pt-8">
+          <a href="#cat-about" class="py-4 md:py-0 md:pr-8 flex flex-col gap-1 group">
+            <span class="font-body text-body-md font-medium text-on-surface-muted">Section 01</span>
+            <span class="font-headline text-2xl font-bold text-primary group-hover:underline">About Doug</span>
+          </a>
+          <a href="#cat-working" class="py-4 md:py-0 md:px-8 flex flex-col gap-1 group">
+            <span class="font-body text-body-md font-medium text-on-surface-muted">Section 02</span>
+            <span class="font-headline text-2xl font-bold text-primary group-hover:underline">Working Together</span>
+          </a>
+          <a href="#cat-basics" class="py-4 md:py-0 md:pl-8 flex flex-col gap-1 group">
+            <span class="font-body text-body-md font-medium text-on-surface-muted">Section 03</span>
+            <span class="font-headline text-2xl font-bold text-primary group-hover:underline">Quick 1031 &amp; DST Answers</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CATEGORY 1: ABOUT DOUG (EXECUTIVE NAVY) -->
+    <section id="cat-about" class="bg-midnight text-on-midnight py-section-md lg:py-section-lg border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-3 lg:pr-8 lg:border-r lg:border-accent/40">
+          <span class="font-body text-body-md font-medium text-accent">Section 01</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-midnight">About <span class="text-accent">Doug</span></h2>
+          <p class="font-body text-body-md text-on-midnight/80">Background, broker-dealer registration, and how I coordinate with your advisory team.</p>
+        </div>
+
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="lg:col-span-8 border-t border-accent/40">
+          <details class="group border-b border-accent/40 py-6" open>
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>Who is Doug Zator, and what does he do?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">I&#39;m Douglas M. Zator, a registered representative of Emerson Equity LLC, Member FINRA/SIPC. I work with real estate investors who are selling, or planning to sell, investment property and want to understand their 1031 exchange options, including Delaware Statutory Trusts (DSTs).</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>How do you work with my qualified intermediary, CPA and attorney?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">Your qualified intermediary (QI) holds your sale proceeds, and your CPA and attorney advise on tax and legal questions. I work alongside them, focusing on replacement options and, where they fit, securities such as DSTs.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>Where do you work?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">I work with real estate investors across the United States, and your property can be in any US state. (Securities offered only where registered.)</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>Where can I check your background?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">On FINRA BrokerCheck, a free public tool: <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="underline text-accent">View Douglas M. Zator on BrokerCheck</a>. My licences and registrations are also listed on my <a href="credentials.html" class="underline text-accent">Credentials page</a>. I encourage everyone to check before working with any financial professional.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CATEGORY 2: WORKING TOGETHER (WARM IVORY) -->
+    <section id="cat-working" class="bg-surface text-primary py-section-md lg:py-section-lg border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-5 lg:pr-8 lg:border-r lg:border-accent/40">
+          <div class="flex flex-col gap-3">
+            <span class="font-body text-body-md font-medium text-on-surface-muted">Section 02</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Working <span class="text-accent">Together</span></h2>
+            <p class="font-body text-body-md text-on-surface-muted">What to expect in a first conversation, timing, compensation, and working with brokers.</p>
+          </div>
+          <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/60 bg-midnight p-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCb2pknA_orFqkqf8lgCJJB7lOoNPwvj0wsrC6iVKsrA7GMRV8gYThIi0cxAbldiioeBxtrp7eRF6uMNYoC_zpGvyWv5CajCRVewdvZsFJKojN-4blS3XkHSSWJG5iOQXUvBEotv46IxP1G6DtfX_c7-wl7G-8h_34uzkds-8CVy2c4IOoLEi_RzvXQ_iQo6fVQ--GKS-OMUqLyTp6UgRFi47j94ipOB-eWrJiH-w6ReEA6XcWjN7SjSch5Kg" alt="Advisors seated across a stone conference table with architectural site plans and leather folios" class="w-full h-full object-cover rounded-sm">
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 border-t border-accent/40">
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>What happens in a first consultation?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">We talk about your property, your timeline and what you want next: more income, less management, simplicity for your family, or something else. I explain the 1031 rules that apply and the replacement options you might consider, including their risks. There&#39;s no obligation to do anything afterwards.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>What should I have ready?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">If you have them: your expected or actual closing date, the closing statement, your QI&#39;s name, the mortgage payoff amount, and a rough idea of what you paid for the property and any improvements. Don&#39;t worry if you don&#39;t have everything; we can start without it.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>When should I contact you?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">Ideally before you list the property, so we can plan replacements before the 45-day clock starts. Before closing is the next best time, because the exchange must be set up with a QI before the sale closes. If you&#39;re already inside your 45 days, contact me as soon as possible.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>How are you paid?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">Compensation and fee wording is pending final approval from Emerson Equity LLC and will link directly to Emerson Equity&#39;s Form CRS.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>Do you only recommend DSTs?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">No. A DST is one option among several, and it isn&#39;t right for everyone. For some investors another property they manage themselves, a net-lease property, or simply selling and paying the tax makes more sense. My job is to explain the trade-offs so you can decide.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>Can you work with my CPA, QI and real estate agent?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">Yes, and I prefer to. With your permission, I&#39;ll coordinate with them so everyone works from the same timeline and numbers.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-primary">
+              <span>Do you work with real estate brokers?</span>
+              <span class="material-symbols-outlined text-[22px] text-primary transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-surface-muted">Yes. Brokers often bring me in when a client is planning a 1031 exchange, especially as a backup option near day 45. See <a href="insights.html" class="underline text-primary">For commercial real estate brokers</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CATEGORY 3: QUICK 1031 & DST ANSWERS (EXECUTIVE NAVY) -->
+    <section id="cat-basics" class="bg-midnight text-on-midnight py-section-md lg:py-section-lg border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-5 lg:pr-8 lg:border-r lg:border-accent/40">
+          <div class="flex flex-col gap-3">
+            <span class="font-body text-body-md font-medium text-accent">Section 03</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-midnight">Quick 1031 and <span class="text-accent">DST Answers</span></h2>
+            <p class="font-body text-body-md text-on-midnight/80">Core IRS timelines, DST eligibility, and property qualification rules.</p>
+          </div>
+          <div class="aspect-[16/9] w-full overflow-hidden rounded-sm border border-accent/60 bg-primary p-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDv_JgWiblRjOpbO0GjBb454-HAeUjGrbbMMkvaRX7T-1_4jyt_k9qSnqhj6jBhe7AX3f36iaO91N6IGCjx5tAc9avCpAuo_GrxbE0NpSJWWPJwGYANqFjTcpfYUx6F4v1EURhomeDz1pm78gkEl_V3EsoA8wRKM5bX-_rCi6DU15zGfy7HZKmvu9FdgQcJapiz4LuK-e_UujYM-yWkfEbhl_adpuKO29M2Z3Xwr_T1Wp3UyX3pv_iWUUQQKTTjXsOr73gxDDv6eg" alt="Neoclassical limestone civic and financial building with subtle bronze detailing in late-afternoon light" class="w-full h-full object-cover rounded-sm">
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 border-t border-accent/40">
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>What is a 1031 exchange?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">A way to defer capital gains taxes when you sell investment or business real estate and reinvest the proceeds in other like-kind real estate, following IRS rules. <a href="https://customized1031.com/resources/1031-exchange-faq/" target="_blank" rel="noopener noreferrer" class="underline text-accent">More in the Customized 1031 FAQ</a>.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>How long do I have?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">45 calendar days from your sale to identify replacement property in writing, and 180 days to close (or your tax-return due date, if earlier, unless you extend). See the <a href="insights.html" class="underline text-accent">first-week checklist</a>.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>Can I exchange into a DST?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">A properly structured DST interest can qualify as like-kind replacement property. Most DSTs are available only to accredited investors and carry risks, including illiquidity and loss of principal. <a href="https://customized1031.com/resources/dst-faq/" target="_blank" rel="noopener noreferrer" class="underline text-accent">More in the DST FAQ</a>.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>Is a 1031 exchange tax-free?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">No. Taxes are deferred, not eliminated, until a later taxable sale.</p>
+          </details>
+          <details class="group border-b border-accent/40 py-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-2xl font-bold text-on-midnight">
+              <span>Can I exchange my home or a vacation house?</span>
+              <span class="material-symbols-outlined text-[22px] text-accent transition-transform group-open:rotate-45 shrink-0">add</span>
+            </summary>
+            <p class="pt-4 font-body text-body-md text-on-midnight/85">Your primary residence doesn&#39;t qualify. A vacation home can qualify only in limited cases where it&#39;s held mainly for investment. Ask your CPA.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONSULTATION CTA (WARM IVORY) -->
+    <section class="bg-surface text-primary py-section-md border-b border-accent/40">
+      <div class="max-w-[1240px] mx-auto px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-body text-body-md font-medium text-on-surface-muted">Personal Consultation</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">Still have <span class="text-accent">a question?</span></h2>
+        </div>
+        <button type="button" onclick="openBookingModal()" class="px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg shrink-0">Book a Time to Talk</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-midnight text-on-midnight py-16 lg:py-20">
+    <div class="max-w-[1240px] mx-auto px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 pb-12 lg:pb-14 border-b border-accent/50 items-start">
+        <!-- Brand Information -->
+        <div class="flex flex-col">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-headline text-[22px] leading-[28px] tracking-[-0.1px] text-on-midnight">Douglas M. Zator</span>
+            <span class="font-label text-[12px] leading-[16px] tracking-[1.4px] uppercase text-accent">1031 Exchange &amp; DST Guidance</span>
+          </div>
+          <p class="font-body text-[14px] leading-[1.65] text-on-midnight/75 mt-5">
+            Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or broker-dealer.
+          </p>
+        </div>
+
+        <!-- Key Navigation -->
+        <div class="flex flex-col gap-5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Navigation</h3>
+          <ul class="flex flex-col gap-3.5">
+            <li><a href="index.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Home</a></li>
+            <li><a href="about.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">About</a></li>
+            <li><a href="learn.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Learn</a></li>
+            <li><a href="insights.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Insights</a></li>
+          </ul>
+        </div>
+
+        <!-- Additional Resources -->
+        <div class="flex flex-col gap-5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Resources</h3>
+          <ul class="flex flex-col gap-3.5">
+            <li><a href="faq.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">FAQ</a></li>
+            <li><a href="credentials.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Credentials</a></li>
+            <li><a href="deadline-calculator.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Deadline Calculator</a></li>
+            <li><a href="contact.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="flex flex-col gap-5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Contact</h3>
+          <ul class="flex flex-col gap-3.5 font-body text-[14px] leading-[20px] text-on-midnight/85">
+            <li>Business address: Pending confirmation</li>
+            <li>Phone: Pending confirmation</li>
+            <li>Email: Pending confirmation</li>
+            <li>Hours: Pending confirmation</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Dedicated Legal Disclosure Area -->
+      <div class="pt-10 lg:pt-12 flex flex-col gap-5 font-body text-[14px] leading-[1.65] text-on-midnight/75">
+        <p>
+          Douglas M. Zator is a registered representative offering securities through Emerson Equity LLC, Member
+          <a href="https://www.finra.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">FINRA</a> /
+          <a href="https://www.sipc.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">SIPC</a>.
+          <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Check the background of Douglas M. Zator on FINRA BrokerCheck</a>.
+        </p>
+        <p>
+          This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through a private placement memorandum to qualified investors. Doug Zator does not give tax or legal advice; consult your own tax adviser and qualified intermediary. Securities are offered only where he is registered.
+        </p>
+        <div class="pt-3 flex flex-wrap items-center gap-x-8 gap-y-3 text-[14px] leading-[20px] text-on-midnight/85">
+          <a href="credentials.html#form-crs" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Form CRS (document to be supplied)</a>
+          <a href="privacy.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Privacy Policy</a>
+          <a href="terms.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="booking-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-midnight/70 flex items-center justify-center p-6">
+    <div class="bg-surface-white w-full max-w-lg rounded-md border border-border-subtle p-8 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-md text-primary">Book a Consultation</h2>
+      <p class="font-body text-body-md text-on-surface-muted">Prototype consultation modal.</p>
+      <button type="button" onclick="closeBookingModal()" class="py-3 rounded bg-primary text-on-primary font-label text-label-lg">Close</button>
+    </div>
+  </div>
+  <script>
+    function openBookingModal() { document.getElementById('booking-modal').classList.remove('hidden'); }
+    function closeBookingModal() { document.getElementById('booking-modal').classList.add('hidden'); }
+  </script>
+
+
+  <script src="assets/enhancements.js"></script>
+</body></html>
