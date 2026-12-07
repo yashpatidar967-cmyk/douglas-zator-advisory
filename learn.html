@@ -113,7 +113,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
         <a href="index.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Home</a>
         <a href="about.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">About</a>
-        <a href="learn.html" aria-current="page" class="font-body text-body-sm font-medium text-primary border-b-2 border-accent py-1">Learn</a>
+                <div class="relative group">
+          <a href="learn.html" aria-current="page" class="inline-flex items-center gap-1 font-body text-body-sm font-medium text-primary border-b-2 border-accent py-1">
+            <span>Learn</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-60 z-50">
+            <div class="bg-surface-white border border-border-subtle rounded shadow-md py-2">
+              <a href="learn.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Exchange Guide</a>
+              <a href="deadline-calculator.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Deadline Calculator</a>
+            </div>
+          </div>
+        </div>
         <a href="insights.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Insights</a>
         <a href="faq.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">FAQ</a>
         <a href="credentials.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Credentials</a>
@@ -128,7 +139,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <nav class="flex flex-col gap-4">
         <a href="index.html" class="font-body text-body-md text-on-surface-muted">Home</a>
         <a href="about.html" class="font-body text-body-md text-on-surface-muted">About</a>
-        <a href="learn.html" class="font-body text-body-md font-medium text-primary">Learn</a>
+                <div class="relative group">
+          <a href="learn.html" aria-current="page" class="inline-flex items-center gap-1 font-body text-body-sm font-medium text-primary border-b-2 border-accent py-1">
+            <span>Learn</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-60 z-50">
+            <div class="bg-surface-white border border-border-subtle rounded shadow-md py-2">
+              <a href="learn.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Exchange Guide</a>
+              <a href="deadline-calculator.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Deadline Calculator</a>
+            </div>
+          </div>
+        </div>
         <a href="insights.html" class="font-body text-body-md text-on-surface-muted">Insights</a>
         <a href="faq.html" class="font-body text-body-md text-on-surface-muted">FAQ</a>
         <a href="credentials.html" class="font-body text-body-md text-on-surface-muted">Credentials</a>
@@ -417,7 +439,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <ul class="flex flex-col gap-3.5">
             <li><a href="index.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Home</a></li>
             <li><a href="about.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">About</a></li>
-            <li><a href="learn.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Learn</a></li>
+            <li>        <div class="relative group">
+          <a href="learn.html" aria-current="page" class="inline-flex items-center gap-1 font-body text-body-sm font-medium text-primary border-b-2 border-accent py-1">
+            <span>Learn</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">expand_more</span>
+          </a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-2 w-60 z-50">
+            <div class="bg-surface-white border border-border-subtle rounded shadow-md py-2">
+              <a href="learn.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Exchange Guide</a>
+              <a href="deadline-calculator.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Deadline Calculator</a>
+            </div>
+          </div>
+        </div></li>
             <li><a href="insights.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Insights</a></li>
           </ul>
         </div>
