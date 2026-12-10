@@ -2,6 +2,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Use | Douglas M. Zator</title>
+  <meta name="description" content="Terms governing access to and use of dougzator.com.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -93,18 +94,25 @@ globalThis.tailwind.config = {
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
   <link rel="stylesheet" href="assets/enhancements.css">
 </head>
-<body class="bg-surface text-on-surface font-body antialiased">
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent/20">
+
+  <!-- GLOBAL STICKY HEADER -->
   <header class="sticky top-0 z-40 bg-surface-white border-b border-border-subtle">
     <div class="max-w-[1240px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
       <a href="index.html" class="flex flex-col shrink-0">
-        <span class="font-headline text-title-lg text-primary tracking-tight">Douglas M. Zator</span>
-        <span class="font-label text-label-sm uppercase text-on-surface-muted">1031 Exchange &amp; DST Guidance</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tracking-tight">Douglas M. Zator</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-muted">1031 Exchange &amp; DST Guidance</span>
       </a>
       <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
-        <a href="index.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary py-1">Home</a>
-        <a href="about.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary py-1">About</a>
+        <a href="index.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Home</a>
+        <a href="about.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">About</a>
                 <div class="relative group">
           <a href="learn.html" class="inline-flex items-center gap-1 font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">
             <span>Learn</span>
@@ -117,74 +125,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
         </div>
-        <a href="insights.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary py-1">Insights</a>
-        <a href="faq.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary py-1">FAQ</a>
-        <a href="credentials.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary py-1">Credentials</a>
-        <a href="contact.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary py-1">Contact</a>
+        <a href="insights.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Insights</a>
+        <a href="faq.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">FAQ</a>
+        <a href="credentials.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Credentials</a>
+        <a href="contact.html" class="font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">Contact</a>
       </nav>
-        <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-border-subtle text-primary hover:bg-surface-alt transition-colors duration-state-change">
-          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
-        </button>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openBookingModal()" class="hidden sm:inline-flex items-center justify-center px-6 py-3 rounded bg-primary text-on-primary hover:bg-midnight transition-colors duration-state-change font-label text-label-lg">Book a Consultation</button>
+        <button type="button" aria-label="Open menu" onclick="document.getElementById(&#39;mobile-menu&#39;).classList.toggle(&#39;hidden&#39;)" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-border-subtle text-primary"><span class="material-symbols-outlined text-[22px]">menu</span></button>
+      </div>
     </div>
-    <div id="mobile-menu" class="hidden lg:hidden bg-surface-white border-t border-border-subtle px-6 py-4">
-      <nav aria-label="Mobile Navigation" class="flex flex-col gap-1">
-        <a href="index.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Home</a>
-        <a href="about.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">About</a>
-        <a href="learn.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Learn — 1031 Exchange Guide</a>
-        <a href="deadline-calculator.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle pl-4">1031 Deadline Calculator</a>
-        <a href="insights.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Insights</a>
-        <a href="faq.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">FAQ</a>
-        <a href="credentials.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Credentials</a>
-        <a href="contact.html" class="font-body text-body-md text-primary py-2.5 border-b border-border-subtle">Contact</a>
-        <a href="contact.html" class="mt-3 w-full inline-flex items-center justify-center px-5 py-3 rounded bg-primary text-on-primary font-label text-label-lg text-center">Book a Consultation</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="py-section-sm lg:py-section-lg">
-    <article class="max-w-[760px] mx-auto px-6 flex flex-col gap-8">
-      <nav aria-label="Breadcrumb" class="font-body text-body-sm text-on-surface-muted flex items-center gap-2">
-        <a href="index.html" class="hover:text-primary">Home</a>
-        <span aria-hidden="true">›</span>
-        <span class="text-primary">Terms of use</span>
-      </nav>
-      <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-primary">Terms of use</h1>
-      <p class="font-body text-body-sm text-on-surface-muted bg-surface-white border border-border-subtle rounded p-4">
-        Draft legal document subject to Emerson Equity compliance and legal review.
-      </p>
-
-      <ol class="flex flex-col gap-6 list-decimal pl-5 font-body text-body-md text-on-surface-muted">
-        <li><strong class="text-primary">Educational content only.</strong> The content on dougzator.com is general education about 1031 exchanges and related topics. It is not tax, legal or investment advice and does not consider your personal circumstances.</li>
-        <li><strong class="text-primary">No offer.</strong> Nothing on this site is an offer to sell, or a solicitation of an offer to buy, any security. Securities are offered only through offering documents to qualified investors, and only in states where Douglas M. Zator is registered.</li>
-        <li><strong class="text-primary">Accuracy.</strong> Information is believed reliable as of its publication date but may change, including tax laws. It is not guaranteed.</li>
-        <li><strong class="text-primary">Third-party links.</strong> Links to other websites (such as FINRA BrokerCheck) are provided for convenience; Douglas M. Zator is not responsible for their content.</li>
-        <li><strong class="text-primary">No relationship.</strong> Using this site or contacting Doug does not create a client relationship.</li>
-        <li><strong class="text-primary">Contact.</strong> Questions about these terms: [Confirmed email address to be supplied by Doug].</li>
-      </ol>
-    </article>
-  </main>
-
-  <footer class="bg-midnight text-on-midnight py-16 lg:py-20">
-    <div class="max-w-[1240px] mx-auto px-6">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 pb-12 lg:pb-14 border-b border-accent/50 items-start">
-        <!-- Brand Information -->
-        <div class="flex flex-col">
-          <div class="flex flex-col gap-1.5">
-            <span class="font-headline text-[22px] leading-[28px] tracking-[-0.1px] text-on-midnight">Douglas M. Zator</span>
-            <span class="font-label text-[12px] leading-[16px] tracking-[1.4px] uppercase text-accent">1031 Exchange &amp; DST Guidance</span>
-          </div>
-          <p class="font-body text-[14px] leading-[1.65] text-on-midnight/75 mt-5">
-            Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or broker-dealer.
-          </p>
-        </div>
-
-        <!-- Key Navigation -->
-        <div class="flex flex-col gap-5">
-          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Navigation</h3>
-          <ul class="flex flex-col gap-3.5">
-            <li><a href="index.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Home</a></li>
-            <li><a href="about.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">About</a></li>
-            <li>        <div class="relative group">
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface-white border-t border-border-subtle px-6 py-6">
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="font-body text-body-md text-on-surface-muted">Home</a>
+        <a href="about.html" class="font-body text-body-md text-on-surface-muted">About</a>
+                <div class="relative group">
           <a href="learn.html" class="inline-flex items-center gap-1 font-body text-body-sm text-on-surface-muted hover:text-primary transition-colors duration-state-change py-1">
             <span>Learn</span>
             <span class="material-symbols-outlined text-[16px]" aria-hidden="true">expand_more</span>
@@ -195,54 +150,220 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <a href="deadline-calculator.html" class="block px-4 py-2.5 font-body text-body-sm text-primary hover:bg-surface-alt">1031 Deadline Calculator</a>
             </div>
           </div>
-        </div></li>
-            <li><a href="insights.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Insights</a></li>
-          </ul>
         </div>
-
-        <!-- Additional Resources -->
-        <div class="flex flex-col gap-5">
-          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Resources</h3>
-          <ul class="flex flex-col gap-3.5">
-            <li><a href="faq.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">FAQ</a></li>
-            <li><a href="credentials.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Credentials</a></li>
-            <li><a href="deadline-calculator.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Deadline Calculator</a></li>
-            <li><a href="contact.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Contact</a></li>
-          </ul>
+        <a href="insights.html" class="font-body text-body-md text-on-surface-muted">Insights</a>
+        <a href="faq.html" class="font-body text-body-md text-on-surface-muted">FAQ</a>
+        <a href="credentials.html" class="font-body text-body-md text-on-surface-muted">Credentials</a>
+        <a href="contact.html" class="font-body text-body-md text-on-surface-muted">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- Section B & C: Breadcrumb & Compact Page Title -->
+    <section class="bg-surface text-primary py-10 lg:py-14 border-b border-accent/40">
+      <div class="max-w-[860px] mx-auto px-6 flex flex-col gap-4">
+        <nav aria-label="Breadcrumb" class="font-body text-body-sm text-on-surface-muted flex flex-wrap items-center gap-2">
+          <a href="index.html" class="hover:text-primary">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Legal</span>
+          <span aria-hidden="true">/</span>
+          <span class="text-primary font-medium">Terms of Use</span>
+        </nav>
+        <div class="flex items-center gap-3 pt-1">
+          <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+          <span class="font-label text-label-sm uppercase text-on-surface-muted">Legal &amp; Compliance</span>
         </div>
+        <h1 class="font-display text-display-md-mobile lg:text-[42px] lg:leading-[52px] text-primary">Terms of Use</h1>
+        <p class="font-body text-[17px] leading-[1.6] text-on-surface-muted">Terms governing access to and use of dougzator.com, operated by Douglas M. Zator.</p>
+        <p class="font-body text-[14px] text-on-surface-muted tabular-nums">Effective date: [Approved Effective Date] &middot; Draft pending Emerson Equity approval</p>
+      </div>
+    </section>
 
-        <!-- Contact Details -->
-        <div class="flex flex-col gap-5">
+    <!-- Section D: Main Policy Content -->
+    <section class="bg-surface-white py-12 lg:py-16">
+      <article class="max-w-[860px] mx-auto px-6 flex flex-col gap-10 policy-body">
+        <nav aria-label="Table of Contents" class="bg-surface border border-border-subtle rounded p-6">
+          <p class="font-label text-[12px] uppercase tracking-[1.4px] text-primary font-semibold mb-3">Table of Contents</p>
+          <ol class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[15px] text-primary list-decimal list-inside">
+            <li><a href="#terms-intro" class="hover:text-accent underline decoration-border-subtle underline-offset-4">Introduction</a></li>
+            <li><a href="#terms-edu" class="hover:text-accent underline decoration-border-subtle underline-offset-4">Educational and Informational Purpose</a></li>
+            <li><a href="#terms-no-offer" class="hover:text-accent underline decoration-border-subtle underline-offset-4">No Offer or Solicitation</a></li>
+            <li><a href="#terms-no-advice" class="hover:text-accent underline decoration-border-subtle underline-offset-4">No Tax or Legal Advice</a></li>
+            <li><a href="#terms-accuracy" class="hover:text-accent underline decoration-border-subtle underline-offset-4">Accuracy of Information</a></li>
+            <li><a href="#terms-third-party" class="hover:text-accent underline decoration-border-subtle underline-offset-4">Third-Party Websites</a></li>
+            <li><a href="#terms-no-client" class="hover:text-accent underline decoration-border-subtle underline-offset-4">No Client Relationship</a></li>
+            <li><a href="#terms-states" class="hover:text-accent underline decoration-border-subtle underline-offset-4">State Registration</a></li>
+            <li><a href="#terms-disclosures" class="hover:text-accent underline decoration-border-subtle underline-offset-4">Securities and Marketing Name Disclosures</a></li>
+            <li><a href="#terms-contact" class="hover:text-accent underline decoration-border-subtle underline-offset-4">Contact Information</a></li>
+          </ol>
+        </nav>
+        <section id="terms-intro" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">1. Introduction</h2>
+          <p>These Terms of Use govern your access to and use of <strong>dougzator.com</strong>, operated by Douglas M. Zator.</p>
+        </section>
+
+        <section id="terms-edu" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">2. Educational and Informational Purpose</h2>
+          <p>The articles, resources, calculators, and other materials on this website are provided for general educational and informational purposes only.</p>
+        </section>
+
+        <section id="terms-no-offer" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">3. No Offer or Solicitation</h2>
+          <p>This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through offering documents to qualified investors.</p>
+        </section>
+
+        <section id="terms-no-advice" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">4. No Tax or Legal Advice</h2>
+          <p>Douglas M. Zator does not provide tax or legal advice. Consult your own tax adviser, attorney and qualified intermediary.</p>
+        </section>
+
+        <section id="terms-accuracy" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">5. Accuracy of Information</h2>
+          <p>Tax laws, securities regulations, and other applicable requirements may change over time. Visitors should independently confirm information relevant to their individual circumstances with qualified professionals.</p>
+        </section>
+
+        <section id="terms-third-party" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">6. Third-Party Websites</h2>
+          <p>This website may contain links to external resources. External websites are not operated by Douglas M. Zator or Emerson Equity LLC, which are not responsible for their content.</p>
+        </section>
+
+        <section id="terms-no-client" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">7. No Client Relationship</h2>
+          <p>Accessing this website, submitting an enquiry, downloading resources, or using website tools does not by itself establish a client relationship.</p>
+        </section>
+
+        <section id="terms-states" class="flex flex-col gap-2 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">8. State Registration</h2>
+          <p>Douglas M. Zator is registered to conduct securities business only with residents of AZ, CA, FL, IL, MN, NV, NY, OR, PA, TX and WA. Information on this site is not a solicitation in any other state.</p>
+        </section>
+
+        <section id="terms-disclosures" class="flex flex-col gap-3 pb-8 border-b border-border-subtle">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">9. Securities and Marketing Name Disclosures</h2>
+          <p>Douglas M. Zator is a registered representative offering securities through Emerson Equity LLC, Member FINRA/SIPC.</p>
+          <p>Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or a broker-dealer. Emerson Equity LLC is not affiliated with Customized 1031.</p>
+        </section>
+
+        <section id="terms-contact" class="flex flex-col gap-2">
+          <h2 class="font-headline text-[24px] leading-[32px] text-primary">10. Contact Information</h2>
+          <p><strong>Douglas M. Zator</strong></p>
+          <p>Physical address: [Approved Physical Address]</p>
+          <p>Email: <a href="mailto:pending@dougzator.com" class="text-primary underline underline-offset-4 hover:text-accent">[Approved Email Address]</a></p>
+          <p>Phone: <a href="tel:+10000000000" class="text-primary underline underline-offset-4 hover:text-accent">[Approved Telephone Number]</a></p>
+        </section>
+      </article>
+    </section>
+    <!-- Section E: Related Policies -->
+    <section class="bg-surface-alt border-t border-border-subtle py-12">
+      <div class="max-w-[860px] mx-auto px-6 flex flex-col gap-5">
+        <h2 class="font-headline text-[20px] leading-[28px] text-primary">Related Legal &amp; Compliance Policies</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-[14px]">
+          <a href="disclaimer.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Website Disclaimer</a>
+          <a href="privacy.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Privacy Policy</a>
+          <a href="terms.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Terms of Use</a>
+          <a href="cookie-policy.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Cookie &amp; Tracking Notice</a>
+          <a href="accessibility.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Accessibility Statement</a>
+          <a href="form-consent.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Form Consent</a>
+          <a href="email-signup.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Email Sign-up Policy</a>
+          <a href="record-keeping.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Record Keeping &amp; Archiving</a>
+          <a href="credentials.html" class="px-4 py-3 rounded bg-surface-white border border-border-subtle text-primary hover:border-accent transition-colors">Credentials &amp; Disclosures</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL COMPLIANT FOOTER -->
+  <footer class="bg-midnight text-on-midnight border-t border-[#64748B]/40">
+    <div class="max-w-[1240px] mx-auto px-6 py-section-md lg:py-section-lg">
+      <!-- Row 1: Primary Footer Navigation (3 Evenly Distributed Columns) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-[#64748B]/50">
+        <!-- Column 1: Contact Information -->
+        <div class="flex flex-col gap-3.5">
           <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Contact</h3>
-          <ul class="flex flex-col gap-3.5 font-body text-[14px] leading-[20px] text-on-midnight/85">
-            <li>Business address: Pending confirmation</li>
-            <li>Phone: Pending confirmation</li>
-            <li>Email: Pending confirmation</li>
-            <li>Hours: Pending confirmation</li>
+          <p class="font-headline text-[18px] text-white">Douglas M. Zator</p>
+          <ul class="flex flex-col gap-2.5 font-body text-[14px] leading-[22px] text-[#E2E8F0]">
+            <li>Business address: [Approved Physical Address]</li>
+            <li>Phone: <a href="tel:+10000000000" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">[Approved Telephone Number]</a></li>
+            <li>Email: <a href="mailto:pending@dougzator.com" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">[Approved Email Address]</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="flex flex-col gap-3.5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Quick Links</h3>
+          <ul class="flex flex-col gap-2.5 font-body text-[14px] leading-[20px] text-[#E2E8F0]">
+            <li><a href="index.html" class="hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-accent transition-colors">About</a></li>
+            <li><a href="learn.html" class="hover:text-accent transition-colors">Learn</a></li>
+            <li><a href="insights.html" class="hover:text-accent transition-colors">Insights</a></li>
+            <li><a href="faq.html" class="hover:text-accent transition-colors">FAQ</a></li>
+            <li><a href="credentials.html" class="hover:text-accent transition-colors">Credentials</a></li>
+            <li><a href="contact.html" class="hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Consultation and Social Links -->
+        <div class="flex flex-col gap-3.5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Consultation &amp; Connect</h3>
+          <ul class="flex flex-col gap-2.5 font-body text-[14px] leading-[20px] text-[#E2E8F0]">
+            <li><a href="https://customized1031.com" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Book a consultation</a></li>
+            <li><a href="deadline-calculator.html" class="hover:text-accent transition-colors">1031 Deadline Calculator</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">LinkedIn [Approved Profile]</a></li>
+            <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">YouTube [Approved Channel]</a></li>
           </ul>
         </div>
       </div>
 
-      <!-- Dedicated Legal Disclosure Area -->
-      <div class="pt-10 lg:pt-12 flex flex-col gap-5 font-body text-[14px] leading-[1.65] text-on-midnight/75">
-        <p>
-          Douglas M. Zator is a registered representative offering securities through Emerson Equity LLC, Member
-          <a href="https://www.finra.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">FINRA</a> /
-          <a href="https://www.sipc.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">SIPC</a>.
-          <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Check the background of Douglas M. Zator on FINRA BrokerCheck</a>.
-        </p>
-        <p>
-          This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through a private placement memorandum to qualified investors. Doug Zator does not give tax or legal advice; consult your own tax adviser and qualified intermediary. Securities are offered only where he is registered.
-        </p>
-        <div class="pt-3 flex flex-wrap items-center gap-x-8 gap-y-3 text-[14px] leading-[20px] text-on-midnight/85">
-          <a href="credentials.html#form-crs" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Form CRS (document to be supplied)</a>
-          <a href="privacy.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Privacy Policy</a>
-          <a href="terms.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Terms of Use</a>
+      <!-- Row 2: Regulatory Links and Legal Policies -->
+      <div class="py-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-x-7 gap-y-3 text-[14px] leading-[20px]">
+          <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">FINRA BrokerCheck</a>
+          <a href="credentials.html#form-crs" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Form CRS (Client Relationship Summary)</a>
+          <a href="credentials.html#how-im-paid" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">How I&#39;m paid</a>
         </div>
+        <div class="flex flex-wrap items-center gap-x-7 gap-y-3 text-[14px] leading-[20px]">
+          <a href="disclaimer.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Website Disclaimer</a>
+          <a href="privacy.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Privacy Policy</a>
+          <a href="terms.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Terms of Use</a>
+          <a href="cookie-policy.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Cookie and Tracking Notice</a>
+          <a href="accessibility.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Accessibility Statement</a>
+          <a href="form-consent.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Form Consent</a>
+          <a href="email-signup.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Email Sign-up</a>
+          <a href="record-keeping.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Record Keeping and Archiving</a>
+        </div>
+      </div>
+
+      <!-- Row 3: Steel-500 Divider -->
+      <hr class="border-t border-[#64748B]" />
+
+      <!-- Row 4: Important Disclosures (Exact Sequence D1 -> D5 -> D2 -> D4 -> D3) -->
+      <div class="py-8 flex flex-col gap-4 font-body text-[14px] leading-[1.6] text-[#E2E8F0]">
+        <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Important Disclosures</h3>
+        <p>
+          Douglas M. Zator is a registered representative offering securities through
+          <a href="credentials.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Emerson Equity LLC</a>, Member
+          <a href="https://www.finra.org" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">FINRA</a>/<a href="https://www.sipc.org" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">SIPC</a>.
+        </p>
+        <p>
+          Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or a broker-dealer. Emerson Equity LLC is not affiliated with Customized 1031.
+        </p>
+        <p>
+          This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through offering documents to qualified investors.
+        </p>
+        <p>
+          Douglas M. Zator is registered to conduct securities business only with residents of AZ, CA, FL, IL, MN, NV, NY, OR, PA, TX and WA. Information on this site is not a solicitation in any other state.
+        </p>
+        <p>
+          Douglas M. Zator does not provide tax or legal advice. Consult your own tax adviser, attorney and qualified intermediary.
+        </p>
+      </div>
+
+      <!-- Row 5: Copyright and Approval Reference -->
+      <div class="pt-6 border-t border-[#64748B]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <p class="font-body text-[14px] leading-[20px] text-[#E2E8F0]">&copy; 2027 Douglas M. Zator. All rights reserved.</p>
+        <p class="font-body text-[12px] leading-[16px] text-[#94A3B8]">[Emerson approval/tracking number] &middot; [date]</p>
       </div>
     </div>
   </footer>
-
-
   <script src="assets/enhancements.js"></script>
-</body></html>
+</body>
+</html>

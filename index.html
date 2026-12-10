@@ -188,8 +188,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-[14px] leading-[20px] font-medium">Book a Consultation</span>
             </button>
 
-            <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center text-center gap-1.5 px-4 py-3 rounded border border-primary text-primary hover:bg-surface-alt transition-colors duration-state-change font-label text-[14px] leading-[20px] font-medium sm:whitespace-nowrap shrink-0">
-              <span>Check My Background on FINRA BrokerCheck</span>
+            <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center text-center gap-1.5 px-4 py-3 rounded border border-primary text-primary hover:bg-surface-alt transition-colors duration-state-change font-label text-[16px] leading-[20px] font-medium sm:whitespace-nowrap shrink-0">
+              <span>Check my background on FINRA BrokerCheck</span>
               <span class="material-symbols-outlined text-[17px]" aria-hidden="true">open_in_new</span>
             </a>
           </div>
@@ -514,6 +514,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="font-body text-body-sm text-on-midnight/75">Day 180 · Maximum Date</span>
               <p id="home-day-180" class="font-headline text-headline-md font-bold text-on-midnight tabular-nums">—</p>
             </div>
+          
+            <p id="home-calc-d9" class="sm:col-span-2 font-body text-[14px] leading-[1.5] text-slate-600 bg-surface-white rounded-sm p-3 mt-1">
+              For general information only. Day 1 is the day after your sale closes. Confirm all dates with your qualified intermediary and CPA. This is not tax or legal advice.
+            </p>
           </div>
 
           <a href="deadline-calculator.html" class="inline-flex items-center gap-2 font-label text-label-lg text-accent hover:underline w-fit">
@@ -532,14 +536,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
           </div>
 
-          <form onsubmit="handleChecklistSubmit(event)" class="flex flex-col sm:flex-row gap-4 items-end">
-            <label class="flex-1 flex flex-col gap-2 w-full">
-              <span class="font-label text-label-lg text-on-midnight">Email address</span>
-              <input id="checklist-email" type="email" required placeholder="you@example.com" class="w-full rounded-sm border border-accent/50 bg-surface-white px-4 py-3 font-body text-body-md text-primary">
+                    <form onsubmit="handleChecklistSubmit(event)" class="flex flex-col gap-3">
+            <div class="flex flex-col sm:flex-row gap-4 items-end">
+              <label class="flex-1 flex flex-col gap-2 w-full">
+                <span class="font-label text-label-lg text-on-midnight">Email address</span>
+                <input id="checklist-email" type="email" required placeholder="you@example.com" class="w-full rounded-sm border border-accent/50 bg-surface-white px-4 py-3 font-body text-body-md text-primary">
+              </label>
+              <button type="submit" class="w-full sm:w-auto px-6 py-3.5 rounded bg-accent text-on-accent hover:bg-surface-white transition-colors duration-state-change font-label text-label-lg shrink-0">
+                Send me the checklist
+              </button>
+            </div>
+            <label class="flex items-start gap-2.5 cursor-pointer text-[14px] text-[#E2E8F0]">
+              <input id="checklist-sms-consent" type="checkbox" class="mt-1 rounded border-accent/60 bg-surface-white text-primary">
+              <span>I agree to receive text messages from Douglas M. Zator regarding my request.</span>
             </label>
-            <button type="submit" class="w-full sm:w-auto px-6 py-3.5 rounded bg-accent text-on-accent hover:bg-surface-white transition-colors duration-state-change font-label text-label-lg shrink-0">
-              Send me the checklist
-            </button>
+            <p class="font-body text-[14px] leading-[1.5] text-[#E2E8F0]">
+              By submitting, you agree that Douglas M. Zator may contact you about your request by phone, email or text at the details provided. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts.
+              <a href="privacy.html" class="text-white underline underline-offset-4 hover:text-accent ml-1">Privacy Policy</a>
+            </p>
           </form>
 
           <div id="checklist-feedback" class="hidden rounded-sm border border-accent/40 bg-primary p-4 text-body-sm text-on-midnight">
@@ -760,71 +774,96 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </section>
   </main>
 
-  <!-- 14. GLOBAL MIDNIGHT NAVY FOOTER -->
-  <footer class="bg-midnight text-on-midnight py-16 lg:py-20">
-    <div class="max-w-[1240px] mx-auto px-6">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 pb-12 lg:pb-14 border-b border-accent/50 items-start">
-        <!-- Brand Information -->
-        <div class="flex flex-col">
-          <div class="flex flex-col gap-1.5">
-            <span class="font-headline text-[22px] leading-[28px] tracking-[-0.1px] text-on-midnight">Douglas M. Zator</span>
-            <span class="font-label text-[12px] leading-[16px] tracking-[1.4px] uppercase text-accent">1031 Exchange &amp; DST Guidance</span>
-          </div>
-          <p class="font-body text-[14px] leading-[1.65] text-on-midnight/75 mt-5">
-            Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or broker-dealer.
-          </p>
-        </div>
-
-        <!-- Key Navigation -->
-        <div class="flex flex-col gap-5">
-          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Navigation</h3>
-          <ul class="flex flex-col gap-3.5">
-            <li><a href="index.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Home</a></li>
-            <li><a href="about.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">About</a></li>
-            <li><a href="learn.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Learn</a></li>
-            <li><a href="insights.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Insights</a></li>
-          </ul>
-        </div>
-
-        <!-- Additional Resources -->
-        <div class="flex flex-col gap-5">
-          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Resources</h3>
-          <ul class="flex flex-col gap-3.5">
-            <li><a href="faq.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">FAQ</a></li>
-            <li><a href="credentials.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Credentials</a></li>
-            <li><a href="deadline-calculator.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Deadline Calculator</a></li>
-            <li><a href="contact.html" class="font-body text-[14px] leading-[20px] text-on-midnight/85 hover:text-accent transition-colors duration-state-change">Contact</a></li>
-          </ul>
-        </div>
-
-        <!-- Contact Details -->
-        <div class="flex flex-col gap-5">
+  <!-- GLOBAL COMPLIANT FOOTER -->
+  <footer class="bg-midnight text-on-midnight border-t border-[#64748B]/40">
+    <div class="max-w-[1240px] mx-auto px-6 py-section-md lg:py-section-lg">
+      <!-- Row 1: Primary Footer Navigation (3 Evenly Distributed Columns) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-[#64748B]/50">
+        <!-- Column 1: Contact Information -->
+        <div class="flex flex-col gap-3.5">
           <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Contact</h3>
-          <ul class="flex flex-col gap-3.5 font-body text-[14px] leading-[20px] text-on-midnight/85">
-            <li>Business address: Pending confirmation</li>
-            <li>Phone: Pending confirmation</li>
-            <li>Email: Pending confirmation</li>
-            <li>Hours: Pending confirmation</li>
+          <p class="font-headline text-[18px] text-white">Douglas M. Zator</p>
+          <ul class="flex flex-col gap-2.5 font-body text-[14px] leading-[22px] text-[#E2E8F0]">
+            <li>Business address: [Approved Physical Address]</li>
+            <li>Phone: <a href="tel:+10000000000" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">[Approved Telephone Number]</a></li>
+            <li>Email: <a href="mailto:pending@dougzator.com" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">[Approved Email Address]</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="flex flex-col gap-3.5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Quick Links</h3>
+          <ul class="flex flex-col gap-2.5 font-body text-[14px] leading-[20px] text-[#E2E8F0]">
+            <li><a href="index.html" class="hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-accent transition-colors">About</a></li>
+            <li><a href="learn.html" class="hover:text-accent transition-colors">Learn</a></li>
+            <li><a href="insights.html" class="hover:text-accent transition-colors">Insights</a></li>
+            <li><a href="faq.html" class="hover:text-accent transition-colors">FAQ</a></li>
+            <li><a href="credentials.html" class="hover:text-accent transition-colors">Credentials</a></li>
+            <li><a href="contact.html" class="hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Consultation and Social Links -->
+        <div class="flex flex-col gap-3.5">
+          <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Consultation &amp; Connect</h3>
+          <ul class="flex flex-col gap-2.5 font-body text-[14px] leading-[20px] text-[#E2E8F0]">
+            <li><a href="https://customized1031.com" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Book a consultation</a></li>
+            <li><a href="deadline-calculator.html" class="hover:text-accent transition-colors">1031 Deadline Calculator</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">LinkedIn [Approved Profile]</a></li>
+            <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="hover:text-accent transition-colors">YouTube [Approved Channel]</a></li>
           </ul>
         </div>
       </div>
 
-      <!-- Dedicated Legal Disclosure Area -->
-      <div class="pt-10 lg:pt-12 flex flex-col gap-5 font-body text-[14px] leading-[1.65] text-on-midnight/75">
-        <p>
-          Douglas M. Zator is a registered representative offering securities through Emerson Equity LLC, Member
-          <a href="https://www.finra.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">FINRA</a> /
-          <a href="https://www.sipc.org/" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">SIPC</a>.
-          <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="text-on-midnight underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Check the background of Douglas M. Zator on FINRA BrokerCheck</a>.
-        </p>
-        <p>
-          This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through a private placement memorandum to qualified investors. Doug Zator does not give tax or legal advice; consult your own tax adviser and qualified intermediary. Securities are offered only where he is registered.
-        </p>
-        <div class="pt-3 flex flex-wrap items-center gap-x-8 gap-y-3 text-[14px] leading-[20px] text-on-midnight/85">
-          <a href="credentials.html#form-crs" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Form CRS (document to be supplied)</a>
-          <a href="privacy.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Privacy Policy</a>
-          <a href="terms.html" class="underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors duration-state-change">Terms of Use</a>
+      <!-- Row 2: Regulatory Links and Legal Policies -->
+      <div class="py-8 flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-x-7 gap-y-3 text-[14px] leading-[20px]">
+          <a href="https://brokercheck.finra.org/individual/summary/6321246" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">FINRA BrokerCheck</a>
+          <a href="credentials.html#form-crs" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Form CRS (Client Relationship Summary)</a>
+          <a href="credentials.html#how-im-paid" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">How I&#39;m paid</a>
         </div>
+        <div class="flex flex-wrap items-center gap-x-7 gap-y-3 text-[14px] leading-[20px]">
+          <a href="disclaimer.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Website Disclaimer</a>
+          <a href="privacy.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Privacy Policy</a>
+          <a href="terms.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Terms of Use</a>
+          <a href="cookie-policy.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Cookie and Tracking Notice</a>
+          <a href="accessibility.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Accessibility Statement</a>
+          <a href="form-consent.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Form Consent</a>
+          <a href="email-signup.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Email Sign-up</a>
+          <a href="record-keeping.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Record Keeping and Archiving</a>
+        </div>
+      </div>
+
+      <!-- Row 3: Steel-500 Divider -->
+      <hr class="border-t border-[#64748B]" />
+
+      <!-- Row 4: Important Disclosures (Exact Sequence D1 -> D5 -> D2 -> D4 -> D3) -->
+      <div class="py-8 flex flex-col gap-4 font-body text-[14px] leading-[1.6] text-[#E2E8F0]">
+        <h3 class="font-label text-[12px] leading-[16px] tracking-[1.4px] font-semibold uppercase text-accent">Important Disclosures</h3>
+        <p>
+          Douglas M. Zator is a registered representative offering securities through
+          <a href="credentials.html" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">Emerson Equity LLC</a>, Member
+          <a href="https://www.finra.org" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">FINRA</a>/<a href="https://www.sipc.org" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-accent/60 underline-offset-4 hover:text-accent">SIPC</a>.
+        </p>
+        <p>
+          Customized 1031 is a marketing name used by Douglas M. Zator and is not a separate entity or a broker-dealer. Emerson Equity LLC is not affiliated with Customized 1031.
+        </p>
+        <p>
+          This website is for educational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Such offers are made only through offering documents to qualified investors.
+        </p>
+        <p>
+          Douglas M. Zator is registered to conduct securities business only with residents of AZ, CA, FL, IL, MN, NV, NY, OR, PA, TX and WA. Information on this site is not a solicitation in any other state.
+        </p>
+        <p>
+          Douglas M. Zator does not provide tax or legal advice. Consult your own tax adviser, attorney and qualified intermediary.
+        </p>
+      </div>
+
+      <!-- Row 5: Copyright and Approval Reference -->
+      <div class="pt-6 border-t border-[#64748B]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <p class="font-body text-[14px] leading-[20px] text-[#E2E8F0]">&copy; 2027 Douglas M. Zator. All rights reserved.</p>
+        <p class="font-body text-[12px] leading-[16px] text-[#94A3B8]">[Emerson approval/tracking number] &middot; [date]</p>
       </div>
     </div>
   </footer>
@@ -880,7 +919,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="font-label text-body-sm font-medium text-primary">US State</span>
               <select required class="w-full rounded border border-border-subtle bg-surface px-3.5 py-2.5 text-body-md text-primary">
                 <option value>Choose…</option>
-                <option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>DC</option><option>FL</option><option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option>NC</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option>
+                <option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>DC</option><option>FL</option><option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option>NC</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option><option value="Other">Other</option>
               </select>
             </label>
             <label class="flex flex-col gap-1.5">
@@ -893,6 +932,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <option>Later</option>
               </select>
             </label>
+          </div>
+                    <label class="flex items-start gap-2.5 cursor-pointer text-[14px] text-primary">
+            <input id="booking-sms-consent" type="checkbox" class="mt-1 rounded border-border-subtle text-primary">
+            <span>I agree to receive text messages from Douglas M. Zator regarding my request.</span>
+          </label>
+          <p class="font-body text-[14px] leading-[1.5] text-on-surface-muted">
+            By submitting, you agree that Douglas M. Zator may contact you about your request by phone, email or text at the details provided. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to opt out of texts.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 text-[14px]">
+            <a href="privacy.html" class="text-primary underline underline-offset-4 hover:text-accent">Privacy Policy</a>
+            <a href="credentials.html#how-im-paid" class="text-primary underline underline-offset-4 hover:text-accent">How I&#39;m paid</a>
           </div>
           <div class="flex items-center gap-3 pt-2">
             <button type="button" onclick="goBookingStep1()" class="px-5 py-3 rounded border border-primary text-primary hover:bg-surface-alt font-label text-label-lg">Back</button>
