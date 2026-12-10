@@ -171,6 +171,11 @@ summary:focus-visible {
   line-height: 1.5;
 }
 
+/* Pending Post Links (disabled until inner post pages are active) */
+a[data-post-pending="true"] {
+  cursor: default;
+}
+
 /* Respect user motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html {

@@ -235,6 +235,12 @@
   }
 
   function onReady() {
+    document.addEventListener('click', function (e) {
+      var pending = e.target.closest('a[data-post-pending="true"]');
+      if (pending) {
+        e.preventDefault();
+      }
+    });
     initCookieBanner();
     initExternalExitModal();
     initStateOtherDisclaimer();
